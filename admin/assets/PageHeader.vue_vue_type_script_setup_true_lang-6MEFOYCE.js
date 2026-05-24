@@ -1,0 +1,1 @@
+import{m as o,i as e,f as c,G as s,h as n,v as a}from"./index-DVOIOMmH.js";const i={class:"mb-6"},l={class:"text-2xl font-bold text-gray-900"},r={key:0,class:"mt-1 text-sm text-gray-500"},u=o({__name:"PageHeader",props:{title:{},subtitle:{}},setup(t){return(m,d)=>(a(),e("div",i,[c("h1",l,s(t.title),1),t.subtitle?(a(),e("p",r,s(t.subtitle),1)):n("",!0)]))}});export{u as _};
