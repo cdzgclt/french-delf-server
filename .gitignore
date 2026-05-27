@@ -1,0 +1,8 @@
+node_modules/
+delf.db
+delf.db-shm
+delf.db-wal
+*.tar.gz
+*.zip
+.env
+.DS_Store
